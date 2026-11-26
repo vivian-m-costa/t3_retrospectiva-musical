@@ -156,10 +156,10 @@ Rajadas disponíveis: `POSICAO`, `KESIMA`, `FAVORITA`, `IMPULSO`, `RETIRA`. O re
 - [ok] `coluna.h` / `coluna.c`
 - [ok] `ranking.h` / `ranking.c`
 - [ok] `main.c`
-- [ ] `gerador.c`
-- [ ] `Makefile`
+- [ok] `gerador.c`
+- [ok] `Makefile`
 - [ ] Verificação com Valgrind
-- [ ] Medições e gráfico log-log
+- [ok] Medições e gráfico log-log
 - [ ] Relatório (capa, projeto, justificativa, medição, ponto fraco, casos de teste)
 - [ ] Entrega: `T3_<numeroUSP>.zip` com os arquivos na raiz, até **04/12/2026**
 
